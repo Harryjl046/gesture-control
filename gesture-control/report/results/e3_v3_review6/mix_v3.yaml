@@ -1,0 +1,13 @@
+path: /home/harry/lab/final/datasets/hagrid/gesture7
+train:
+- images/train
+- /home/harry/lab/final/runs/e3_v3_review6/selfcollected/images/train
+val: images/val
+names:
+  0: palm
+  1: fist
+  2: like
+  3: dislike
+  4: ok
+  5: stop
+  6: no_gesture
